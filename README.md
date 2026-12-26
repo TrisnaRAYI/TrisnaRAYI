@@ -17,15 +17,18 @@ I'm **Trisna Rayi Priyadi**, a Full-Stack Web Developer, Data Engineer, and Info
 - **Design:** UI/UX, graphic design, and thoughtful digital experiences.
 - **Data Engineering:** SQL, relational databases, data management, and information systems.
 
-## Technologies & tools
-
-Languages, frameworks, databases, architecture patterns, and tools I work with or explore.
-
-<p align="center"><img src="./skills-motion-25.svg" width="100%" alt="Animated monochrome icons: HTML, CSS, Tailwind CSS, JavaScript, TypeScript, React, Python, Java, PHP, C, C++, C#, Node.js, Express.js, ASP.NET, MVC, MySQL, PostgreSQL, Oracle, Supabase, Git, GitHub, VS Code, Vercel, Figma" /></p>
-
 ## Selected work
 
-**[AyoNugas](https://ayonugas.vercel.app/)** — An academic productivity web application for organizing assignments, prioritizing deadlines, and tracking personal cash flow. Built with Supabase and deployed on Vercel.
+**[AyoNugas](https://ayonugas.vercel.app/)** — Academic productivity web application for students.
+
+- **Purpose:** Organize assignments, prioritize deadlines, and track academic schedules and personal cash flow in one place.
+- **Project stack:** Supabase · Vercel (deployed web application).
+
+## Technical toolkit
+
+A mix of hands-on experience, technical familiarity, and ongoing learning. **Project use** highlights technologies applied in deployed work.
+
+<p align="center"><img src="./technology-stack-grouped.svg" width="100%" alt="Animated monochrome technical toolkit, organized by web development, programming and architecture, data and databases, and design and development tools. HTML, CSS, Tailwind CSS, JavaScript, TypeScript, React, Node.js, Express.js, PHP, ASP.NET, Python, Java, C, C++, C#, MVC, MySQL, PostgreSQL, Oracle, Supabase, Git, GitHub, VS Code, Vercel, Figma. Supabase and Vercel are marked as project use." /></p>
 
 ## GitHub activity
 
