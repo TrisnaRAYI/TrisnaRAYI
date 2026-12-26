@@ -48,10 +48,20 @@ Hi, I'm **Trisna Rayi Priyadi**, an Information Systems student at **Gunadarma U
 ## GitHub activity
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TrisnaRAYI&bg_color=101415&color=D7F451&line=D7F451&point=F6F7F0&area=true&area_color=52602B&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub activity graph" />
-  <img src="https://streak-stats.demolab.com?user=TrisnaRAYI&theme=dark&hide_border=true&background=101415&ring=D7F451&fire=D7F451&currStreakLabel=D7F451" alt="GitHub contribution streak" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api?username=TrisnaRAYI&show_icons=true&hide_border=true&bg_color=101415&title_color=D7F451&icon_color=D7F451&text_color=F6F7F0&hide_rank=true" alt="GitHub public statistics" width="48%" />
+  <img src="https://raw.githubusercontent.com/TrisnaRAYI/TrisnaRAYI/output/activity.svg" alt="GitHub contribution dashboard, last 30 days and twelve-month summary" width="100%" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=TrisnaRAYI&theme=dark&hide_border=true&background=101415&ring=D7F451&fire=D7F451&currStreakLabel=D7F451" alt="GitHub contribution streak" width="60%" />
 </div>
+
+### Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TrisnaRAYI/TrisnaRAYI/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TrisnaRAYI/TrisnaRAYI/output/snake-light.svg">
+  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/TrisnaRAYI/TrisnaRAYI/output/snake-light.svg" width="100%" />
+</picture>
+
+<sub>Contribution dashboard and snake refresh daily via <a href="https://github.com/TrisnaRAYI/TrisnaRAYI/actions/workflows/profile.yml">GitHub Actions</a>.</sub>
 
 ## Connect
 
