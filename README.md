@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./profile-banner.svg" alt="TRISNA RAYI PRIYADI — Aspiring Full-Stack Developer, UI/UX, Visual Design and Data" width="100%" />
+  <img src="./profile-banner.svg" alt="TRISNA RAYI PRIYADI — Full-Stack Developer, UI/UX, Visual Design and Data" width="100%" />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2700&pause=1400&color=E2E2E2&center=true&vCenter=true&width=650&height=42&lines=Software+Development;User-Centered+Design;Data+%26+Information+Systems">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2700&pause=1400&color=4A4A4A&center=true&vCenter=true&width=650&height=42&lines=Software+Development;User-Centered+Design;Data+%26+Information+Systems" alt="Software development · User-centered design · Data and information systems" />
