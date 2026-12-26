@@ -7,6 +7,7 @@
   <br/>
   <a href="https://www.linkedin.com/in/trisnarayip/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-171717?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://www.instagram.com/trsnaarp/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-171717?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="mailto:trisnarayip@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-171717?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </div>
 
 ## About
