@@ -21,7 +21,7 @@ I'm **Trisna Rayi Priyadi**, a Full-Stack Web Developer, Data Engineer, and Info
 
 Languages, frameworks, databases, architecture patterns, and tools I work with or explore.
 
-<p align="center"><img src="./skills-motion-24.svg" width="100%" alt="Animated monochrome icons: HTML, CSS, JavaScript, TypeScript, React, Python, Java, PHP, C, C++, C#, Node.js, Express.js, ASP.NET, MVC, MySQL, PostgreSQL, Oracle, Supabase, Git, GitHub, VS Code, Vercel, Figma" /></p>
+<p align="center"><img src="./skills-motion-25.svg" width="100%" alt="Animated monochrome icons: HTML, CSS, Tailwind CSS, JavaScript, TypeScript, React, Python, Java, PHP, C, C++, C#, Node.js, Express.js, ASP.NET, MVC, MySQL, PostgreSQL, Oracle, Supabase, Git, GitHub, VS Code, Vercel, Figma" /></p>
 
 ## Selected work
 
