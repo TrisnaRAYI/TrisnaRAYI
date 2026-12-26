@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="./profile-banner.svg" alt="TRISNA RAYI PRIYADI — Full-Stack Developer, UI/UX, Visual Design and Data" width="100%" />
+  <img src="./profile-banner-web.svg" alt="TRISNA RAYI PRIYADI — Full-Stack Web Developer, UI/UX, Visual Design and Data Engineer" width="100%" />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2700&pause=1400&color=E2E2E2&center=true&vCenter=true&width=650&height=42&lines=Full-Stack+Development;User-Centered+Design;Data+%26+Information+Systems">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2700&pause=1400&color=4A4A4A&center=true&vCenter=true&width=650&height=42&lines=Full-Stack+Development;User-Centered+Design;Data+%26+Information+Systems" alt="Full-stack development · User-centered design · Data and information systems" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2700&pause=1400&color=E2E2E2&center=true&vCenter=true&width=650&height=42&lines=Full-Stack+Web+Developer;Data+Engineer;User-Centered+Design">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2700&pause=1400&color=4A4A4A&center=true&vCenter=true&width=650&height=42&lines=Full-Stack+Web+Developer;Data+Engineer;User-Centered+Design" alt="Full-stack web developer · Data engineer · User-centered design" />
   </picture>
   <br/>
   <a href="https://www.linkedin.com/in/trisnarayip/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-171717?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -11,17 +11,17 @@
 
 ## About
 
-I'm **Trisna Rayi Priyadi**, a Full-Stack Developer and Information Systems student at Gunadarma University, Indonesia. I build web applications that bring together software development, user-centered design, and data, with a focus on practical solutions and continuous improvement.
+I'm **Trisna Rayi Priyadi**, a Full-Stack Web Developer, Data Engineer, and Information Systems student at Gunadarma University, Indonesia. I build web applications that bring together software development, user-centered design, and data, with a focus on practical solutions and continuous improvement.
 
 - **Development:** Web applications, frontend and backend development, and software architecture.
 - **Design:** UI/UX, graphic design, and thoughtful digital experiences.
-- **Data:** SQL, relational databases, and information systems.
+- **Data Engineering:** SQL, relational databases, data management, and information systems.
 
 ## Technologies & tools
 
 Languages, frameworks, databases, architecture patterns, and tools I work with or explore.
 
-<p align="center"><img src="./skills-motion.svg" width="100%" alt="Animated monochrome icons: HTML, CSS, JavaScript, TypeScript, React, Python, Java, PHP, C, C++, C#, Node.js, Express.js, ASP.NET, MVC, MySQL, PostgreSQL, Oracle, Supabase, Git, GitHub, VS Code, Vercel, Figma" /></p>
+<p align="center"><img src="./skills-motion-24.svg" width="100%" alt="Animated monochrome icons: HTML, CSS, JavaScript, TypeScript, React, Python, Java, PHP, C, C++, C#, Node.js, Express.js, ASP.NET, MVC, MySQL, PostgreSQL, Oracle, Supabase, Git, GitHub, VS Code, Vercel, Figma" /></p>
 
 ## Selected work
 
