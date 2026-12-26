@@ -26,9 +26,9 @@ I'm **Trisna Rayi Priyadi**, a Full-Stack Web Developer, Data Engineer, and Info
 
 ## Technical toolkit
 
-A mix of hands-on experience, technical familiarity, and ongoing learning. **Project use** highlights technologies applied in deployed work.
+A mix of hands-on experience, technical familiarity, and ongoing learning.
 
-<p align="center"><img src="./technology-stack-grouped.svg" width="100%" alt="Animated monochrome technical toolkit, organized by web development, programming and architecture, data and databases, and design and development tools. HTML, CSS, Tailwind CSS, JavaScript, TypeScript, React, Node.js, Express.js, PHP, ASP.NET, Python, Java, C, C++, C#, MVC, MySQL, PostgreSQL, Oracle, Supabase, Git, GitHub, VS Code, Vercel, Figma. Supabase and Vercel are marked as project use." /></p>
+<p align="center"><img src="./technology-stack-monochrome.svg" width="100%" alt="Animated monochrome technical toolkit, organized by web development, programming and architecture, data and databases, and design and development tools. HTML, CSS, Tailwind CSS, JavaScript, TypeScript, React, Node.js, Express.js, PHP, ASP.NET, Python, Java, C, C++, C#, MVC, MySQL, PostgreSQL, Oracle, Supabase, Git, GitHub, VS Code, Vercel, Figma." /></p>
 
 ## GitHub activity
 
