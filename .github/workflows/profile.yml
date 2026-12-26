@@ -1,0 +1,90 @@
+name: Refresh profile visuals
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/profile.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-visuals
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=olive
+            dist/snake-dark.svg?palette=github-dark&color_snake=lime
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Generate branded activity dashboard
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_USER: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          from pathlib import Path
+          from datetime import datetime, timezone
+          query = '''query($login:String!) {
+            user(login:$login) {
+              repositories(privacy:PUBLIC, ownerAffiliations:OWNER) { totalCount }
+              followers { totalCount }
+              contributionsCollection {
+                contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } }
+              }
+            }
+          }'''
+          payload = json.dumps({'query':query,'variables':{'login':os.environ['GH_USER']}}).encode()
+          request = urllib.request.Request('https://api.github.com/graphql', data=payload, headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Content-Type':'application/json','User-Agent':'profile-visuals'})
+          with urllib.request.urlopen(request, timeout=30) as response:
+              data = json.load(response)
+          if data.get('errors'):
+              raise RuntimeError('GitHub GraphQL query failed')
+          user = data['data']['user']
+          cal = user['contributionsCollection']['contributionCalendar']
+          days = [d for week in cal['weeks'] for d in week['contributionDays']]
+          recent = days[-30:]
+          peak = max([d['contributionCount'] for d in recent] + [1])
+          active = sum(d['contributionCount'] > 0 for d in days)
+          bars = []
+          for i,d in enumerate(recent):
+              n = d['contributionCount']
+              h = max(3, 75*n/peak)
+              color = '#D7F451' if n else '#394341'
+              bars.append(f'<rect x="{44+i*31}" y="{264-h:.1f}" width="23" height="{h:.1f}" rx="3" fill="{color}"><title>{d["date"]}: {n} contributions</title></rect>')
+          labels = [('CONTRIBUTIONS', cal['totalContributions']), ('ACTIVE DAYS', active), ('PUBLIC REPOSITORIES', user['repositories']['totalCount']), ('FOLLOWERS', user['followers']['totalCount'])]
+          cards = []
+          for i,(label,value) in enumerate(labels):
+              x = 44 + i*240
+              cards.append(f'<text x="{x}" y="98" class="label">{label}</text><text x="{x}" y="139" class="metric">{value:,}</text>')
+          stamp = datetime.now(timezone.utc).date().isoformat()
+          svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 310" width="1020" height="310" role="img" aria-label="GitHub contribution activity dashboard">
+            <style>text{{font-family:Arial,Helvetica,sans-serif}} .label{{fill:#A8B2AD;font-size:13px;letter-spacing:1.4px}} .metric{{fill:#D7F451;font-size:34px;font-weight:700}}</style>
+            <rect width="1020" height="310" rx="14" fill="#101415"/><rect x="1" y="1" width="1018" height="308" rx="13" fill="none" stroke="#394341"/>
+            <text x="44" y="49" fill="#F6F7F0" font-size="24" font-weight="700">GitHub activity</text><text x="976" y="49" text-anchor="end" fill="#A8B2AD" font-size="13">Last 12 months · {stamp}</text>
+            {''.join(cards)}<path d="M44 155H976" stroke="#394341"/><text x="44" y="180" fill="#A8B2AD" font-size="13">LAST 30 DAYS</text>
+            {''.join(bars)}<text x="44" y="287" fill="#A8B2AD" font-size="12">{recent[0]['date']}</text><text x="976" y="287" text-anchor="end" fill="#A8B2AD" font-size="12">{recent[-1]['date']}</text>
+          </svg>'''
+          Path('dist').mkdir(exist_ok=True)
+          Path('dist/activity.svg').write_text(svg, encoding='utf-8')
+          PY
+      - name: Publish generated visuals
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
