@@ -1,71 +1,44 @@
 <div align="center">
-  <img src="./profile-banner.svg" alt="Trisna Rayi — Aspiring Full-Stack Developer" width="100%" />
-  <br/>
+  <img src="./profile-banner.svg" alt="TRISNA RAYI PRIYADI — Aspiring Full-Stack Developer, UI/UX, Visual Design and Data" width="100%" />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=1000&color=D7F451&center=true&vCenter=true&width=650&lines=Information+Systems+Student;Developer+in+the+making;Creative+thinking.+Practical+building.">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=1000&color=51652B&center=true&vCenter=true&width=650&lines=Information+Systems+Student;Developer+in+the+making;Creative+thinking.+Practical+building." alt="Information Systems Student · Developer in the making · Creative thinking" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2700&pause=1400&color=E2E2E2&center=true&vCenter=true&width=650&height=42&lines=Software+Development;User-Centered+Design;Data+%26+Information+Systems">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2700&pause=1400&color=4A4A4A&center=true&vCenter=true&width=650&height=42&lines=Software+Development;User-Centered+Design;Data+%26+Information+Systems" alt="Software development · User-centered design · Data and information systems" />
   </picture>
   <br/>
-  <a href="https://www.linkedin.com/in/trisnarayip/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-101415?style=for-the-badge&logo=linkedin&logoColor=D7F451" /></a>
-  <a href="https://www.instagram.com/trsnaarp/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-101415?style=for-the-badge&logo=instagram&logoColor=D7F451" /></a>
-  <a href="https://ayonugas.vercel.app/"><img alt="AyoNugas" src="https://img.shields.io/badge/AyoNugas-D7F451?style=for-the-badge&logo=vercel&logoColor=101415" /></a>
+  <a href="https://www.linkedin.com/in/trisnarayip/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-171717?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.instagram.com/trsnaarp/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-171717?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </div>
 
-## About me
+## About
 
-Hi, I'm **Trisna Rayi Priyadi**, an Information Systems student at **Gunadarma University, Indonesia**. I'm developing my skills in full-stack web development, with an interest in UI/UX, graphic design and data. I enjoy turning everyday problems into useful digital products.
+I'm **Trisna Rayi Priyadi**, an Information Systems student at Gunadarma University, Indonesia. My interests sit at the intersection of software development, visual design, and data. I am building a foundation in full-stack engineering through hands-on projects and continuous learning.
 
-- Building and refining **AyoNugas**, an academic productivity platform.
-- Learning programming fundamentals, databases, frontend and backend development.
-- Combining software development and visual design to create thoughtful user experiences.
+- **Development:** Web applications, frontend and backend fundamentals, and software engineering.
+- **Design:** UI/UX, graphic design, and thoughtful digital experiences.
+- **Data:** SQL, relational databases, and information systems.
 
-## Featured project
+## Technologies & tools
 
-<table>
-  <tr>
-    <td width="100%">
-      <h3>AyoNugas</h3>
-      <p>Academic productivity, simplified.</p>
-      <p>A web application that helps students organize assignments, prioritize upcoming deadlines and manage personal cash flow in one place.</p>
-      <img src="https://img.shields.io/badge/Supabase-101415?style=flat-square&logo=supabase&logoColor=D7F451" alt="Supabase" /> <img src="https://img.shields.io/badge/Vercel-101415?style=flat-square&logo=vercel&logoColor=D7F451" alt="Vercel" />
-      <p><a href="https://ayonugas.vercel.app/"><strong>Explore the live application →</strong></a></p>
-    </td>
-  </tr>
-</table>
+Tools I work with and technologies I am exploring as I develop my skills.
 
-## Technology & tools
+<p align="center"><img src="./skills-motion.svg" width="100%" alt="Animated monochrome icons: HTML, CSS, JavaScript, TypeScript, Python, Java, React, Node.js, PostgreSQL, Supabase, Git, GitHub, VS Code, Vercel and Figma" /></p>
 
-**Building with and exploring**
+## Selected work
 
-<p><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=html,css,js,ts,py,java,react,nodejs,postgres,supabase,git,github,vscode,vercel,figma&perline=8" alt="HTML, CSS, JavaScript, TypeScript, Python, Java, React, Node.js, PostgreSQL, Supabase, Git, GitHub, VS Code, Vercel, Figma" /></a></p>
-
-| Development focus | Creative focus |
-| :--- | :--- |
-| Frontend & backend fundamentals | UI/UX and interface design |
-| Database design & SQL | Visual identity and graphic design |
-| Full-stack projects & deployment | User-centered product thinking |
+**[AyoNugas](https://ayonugas.vercel.app/)** — An academic productivity web application for organizing assignments, prioritizing deadlines, and tracking personal cash flow. Built with Supabase and deployed on Vercel.
 
 ## GitHub activity
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/TrisnaRAYI/TrisnaRAYI/output/activity.svg" alt="GitHub contribution dashboard, last 30 days and twelve-month summary" width="100%" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=TrisnaRAYI&theme=dark&hide_border=true&background=101415&ring=D7F451&fire=D7F451&currStreakLabel=D7F451" alt="GitHub contribution streak" width="60%" />
+  <img src="https://raw.githubusercontent.com/TrisnaRAYI/TrisnaRAYI/output/activity-mono.svg" alt="GitHub activity — contributions, active days, current and longest streak, public repositories, and a 30-day trend" width="100%" />
 </div>
 
 ### Contribution snake
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TrisnaRAYI/TrisnaRAYI/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TrisnaRAYI/TrisnaRAYI/output/snake-light.svg">
-  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/TrisnaRAYI/TrisnaRAYI/output/snake-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TrisnaRAYI/TrisnaRAYI/output/snake-mono-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TrisnaRAYI/TrisnaRAYI/output/snake-mono-light.svg">
+  <img alt="Animated monochrome contribution snake" src="https://raw.githubusercontent.com/TrisnaRAYI/TrisnaRAYI/output/snake-mono-light.svg" width="100%" />
 </picture>
 
-<sub>Contribution dashboard and snake refresh daily via <a href="https://github.com/TrisnaRAYI/TrisnaRAYI/actions/workflows/profile.yml">GitHub Actions</a>.</sub>
-
-## Connect
-
-Let's connect and grow together. Find me on [LinkedIn](https://www.linkedin.com/in/trisnarayip/) or [Instagram](https://www.instagram.com/trsnaarp/).
-
----
-<div align="center"><sub>Always learning. Always building. — Trisna Rayi</sub></div>
+<sub>Profile activity visuals are generated daily with <a href="https://github.com/TrisnaRAYI/TrisnaRAYI/actions/workflows/profile.yml">GitHub Actions</a>.</sub>
